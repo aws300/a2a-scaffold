@@ -32,3 +32,6 @@ Thumbs.db
 
 # Temp
 /tmp/
+
+# Git worktrees
+.worktrees/
